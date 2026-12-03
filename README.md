@@ -11,7 +11,6 @@
 
 - 📍 Seoul, South Korea
 - 🔄 Career pivot: 24-year B2B tech sales (Intel, ASUS, CJ) → AI Engineer
-- 📄 Co-first author, **ACL 2025** — Biomedical Co-Scientist Agent
 - 🤖 Contributor: **AIGEN Project** — 3B Biomedical Agent (GDPO · SFT · Uncertainty Head)
 - 🎓 AIFFEL Deep Learning Developer Course, 15th cohort (2026.03)
 - 🏆 KAIST AIP 3rd cohort — Commissioner of Korean Intellectual Property Office Award
